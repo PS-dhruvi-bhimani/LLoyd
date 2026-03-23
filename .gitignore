@@ -1,0 +1,22 @@
+# Environments
+.env
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Data & Outputs
+data/
+storage/
+outputs/
+jobs_manifest.json
+
+# IDEs
+.vscode/
+.idea/
+.gemini/
+
+# OS files
+.DS_Store
+Thumbs.db

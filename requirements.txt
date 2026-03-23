@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+tqdm
+openai
+python-dotenv
+lxml
+openpyxl
+Pillow
+PyMuPDF
+docling
